@@ -1,6 +1,6 @@
 # EX-NO-12-ELGAMAL-ALGORITHM
-## Name: VINOLIA ALAINA. R
-## Reg no: 212224240184
+## Name: Aaron Mariyan A
+## Reg no: 212224040004
 ## Date: 02.12.2026
 
 ## AIM:
